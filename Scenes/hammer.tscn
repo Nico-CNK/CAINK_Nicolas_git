@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bjx2cgwwis7s4" path="res://Scripts/hammer.gd" id="1_010gp"]
 [ext_resource type="Texture2D" uid="uid://mhha3o55g0qt" path="res://Assets/Sprites/hammer.png" id="1_kxv3n"]
+[ext_resource type="AudioStream" uid="uid://ck8u26ymcr1b0" path="res://Assets/Sounds/impactPlank_medium_000.ogg" id="3_l8gpf"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_umx8v"]
 radius = 133.00375
@@ -18,3 +19,6 @@ texture = ExtResource("1_kxv3n")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1568890612]
 shape = SubResource("CircleShape2D_umx8v")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=603039482]
+stream = ExtResource("3_l8gpf")

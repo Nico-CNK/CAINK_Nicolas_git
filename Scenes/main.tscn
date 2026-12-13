@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://dujo6pnabyxw8" path="res://Scenes/hammer.tscn" id="1_jjgbg"]
 [ext_resource type="Texture2D" uid="uid://cgrkdsrxoll8o" path="res://Assets/Sprites/Background_Grid.png" id="2_jjvhh"]
 [ext_resource type="PackedScene" uid="uid://x84fokv1ns67" path="res://Scenes/Animals/hippo.tscn" id="3_jjvhh"]
+[ext_resource type="AudioStream" uid="uid://dws6xuuktj6nq" path="res://Assets/Sounds/impactBell_heavy_003.ogg" id="5_kry3j"]
 
 [node name="Main" type="Node2D" unique_id=2013390548]
 script = ExtResource("1_bo1nx")
@@ -17,3 +18,6 @@ texture = ExtResource("2_jjvhh")
 position = Vector2(872, 471)
 
 [node name="Hammer" parent="." unique_id=1920266314 instance=ExtResource("1_jjgbg")]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1065706534]
+stream = ExtResource("5_kry3j")

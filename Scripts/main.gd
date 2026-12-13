@@ -1,6 +1,7 @@
 extends Node
 @onready var hammer: Hammer = $Hammer
 @onready var hippo: Animal = $Hippo
+@onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 #Variables
 var score: int = 0:
@@ -11,7 +12,7 @@ var score: int = 0:
 func _ready() -> void:
 	hippo.health = 3
 	print(hippo.health)
-
+	hippo.died.connect(on_animal_died)
 #VILAIN PAS BEAU:
 #func _unhandled_input(event: InputEvent) -> void:
 	#if event.is_action_pressed("hammer_click"):
@@ -21,3 +22,5 @@ func _ready() -> void:
 	#print("smash")
 	#hippo.health -= hammer.damage
 	#print(hippo.health)
+func on_animal_died() -> void:
+	audio_stream_player_2d.play()
