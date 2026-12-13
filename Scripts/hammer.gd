@@ -11,6 +11,12 @@ class_name Hammer
 func _ready() -> void:
 	pass 
 
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("hammer_click"):
+		for overlapping_area in get_overlapping_areas():
+			if overlapping_area.name == "Hippo":
+				overlapping_area.take_damage(1)
+	
 
 func _process(delta: float) -> void:
 	global_position = get_global_mouse_position()

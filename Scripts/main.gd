@@ -12,11 +12,12 @@ func _ready() -> void:
 	hippo.health = 3
 	print(hippo.health)
 
-func _unhandled_input(event: InputEvent) -> void:
-	hammer_smash()
-
-func hammer_smash():
-	if Input.is_action_just_pressed("hammer_click"):
-		hippo.health -= hammer.damage
-		print(hippo.health)
-		
+#VILAIN PAS BEAU:
+#func _unhandled_input(event: InputEvent) -> void:
+	#if event.is_action_pressed("hammer_click"):
+		#hammer_smash()
+#
+#func hammer_smash():
+	#print("smash")
+	#hippo.health -= hammer.damage
+	#print(hippo.health)
