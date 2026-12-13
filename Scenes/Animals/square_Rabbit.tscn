@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cempo0h6hh8hy"]
+
+[ext_resource type="Texture2D" uid="uid://dtwqcwmal7mqu" path="res://Assets/Sprites/square_rabbit.png" id="1_d3e3m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cbyeo"]
+size = Vector2(292, 310)
+
+[node name="Hippo" type="Area2D" unique_id=1051828507]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2104901842]
+scale = Vector2(0.73046875, 0.73046875)
+texture = ExtResource("1_d3e3m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=33238307]
+position = Vector2(1, 6)
+shape = SubResource("RectangleShape2D_cbyeo")

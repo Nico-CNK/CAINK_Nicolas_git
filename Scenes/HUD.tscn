@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://2rh1vexwivfe"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1373144689]
+
+[node name="Score_Label" type="Label" parent="." unique_id=208867015]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Score :"
+
+[node name="Life_Label" type="Label" parent="." unique_id=1689193189]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Life"
+
+[node name="Countdown_Label" type="Label" parent="." unique_id=244017196]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Timer :"
+
+[node name="Restart_Button" type="Button" parent="." unique_id=835658699]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "RESTART"
