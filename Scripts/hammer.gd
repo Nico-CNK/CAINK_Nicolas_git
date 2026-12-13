@@ -1,12 +1,23 @@
 extends Area2D
 class_name Hammer
 
+#Parameters
+@export var life: int = 3
+@export var damage: int = 1
+
+#Signals
+signal deal_damage(int)
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	pass 
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	global_position = get_global_mouse_position()
+
+func _unhandled_input(event: InputEvent) -> void:
+	if Input.is_action_just_pressed("hammer_click"):
+		print("Je clique")
+		deal_damage.emit(damage)
+		

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dujo6pnabyxw8"]
+
+[ext_resource type="Script" uid="uid://bjx2cgwwis7s4" path="res://Scripts/hammer.gd" id="1_010gp"]
+[ext_resource type="Texture2D" uid="uid://mhha3o55g0qt" path="res://Assets/Sprites/hammer.png" id="1_kxv3n"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_umx8v"]
+radius = 133.00375
+
+[node name="Hammer" type="Area2D" unique_id=1920266314]
+script = ExtResource("1_010gp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1425982946]
+position = Vector2(0, 122)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_kxv3n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1568890612]
+shape = SubResource("CircleShape2D_umx8v")

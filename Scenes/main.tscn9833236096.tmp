@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c610edbgi2gai"]
+
+[ext_resource type="Script" uid="uid://do1ftgbynf623" path="res://Scripts/main.gd" id="1_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://dujo6pnabyxw8" path="res://Scenes/hammer.tscn" id="1_jjgbg"]
+
+[node name="Main" type="Node2D" unique_id=2013390548]
+script = ExtResource("1_bo1nx")
+
+[node name="Hammer" parent="." unique_id=1920266314 instance=ExtResource("1_jjgbg")]
