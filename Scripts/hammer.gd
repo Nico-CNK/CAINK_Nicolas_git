@@ -6,7 +6,6 @@ class_name Hammer
 @export var damage: int = 1
 
 #Signals
-signal deal_damage(int)
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -15,6 +14,3 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	global_position = get_global_mouse_position()
-
-
-		
