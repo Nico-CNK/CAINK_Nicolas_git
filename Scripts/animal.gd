@@ -1,4 +1,5 @@
-extends Node
+extends Area2D
+class_name Animal
 
 
 # Called when the node enters the scene tree for the first time.
