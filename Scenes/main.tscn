@@ -11,4 +11,3 @@ script = ExtResource("1_bo1nx")
 
 [node name="Hippo" parent="." unique_id=1051828507 instance=ExtResource("3_jjvhh")]
 position = Vector2(872, 471)
-animal_type = 3
