@@ -2,12 +2,18 @@
 
 [ext_resource type="Script" uid="uid://do1ftgbynf623" path="res://Scripts/main.gd" id="1_bo1nx"]
 [ext_resource type="PackedScene" uid="uid://dujo6pnabyxw8" path="res://Scenes/hammer.tscn" id="1_jjgbg"]
+[ext_resource type="Texture2D" uid="uid://cgrkdsrxoll8o" path="res://Assets/Sprites/Background_Grid.png" id="2_jjvhh"]
 [ext_resource type="PackedScene" uid="uid://x84fokv1ns67" path="res://Scenes/Animals/hippo.tscn" id="3_jjvhh"]
 
 [node name="Main" type="Node2D" unique_id=2013390548]
 script = ExtResource("1_bo1nx")
 
-[node name="Hammer" parent="." unique_id=1920266314 instance=ExtResource("1_jjgbg")]
+[node name="BackgroundGrid" type="Sprite2D" parent="." unique_id=744449998]
+position = Vector2(975, 539.00006)
+scale = Vector2(0.6758312, 0.6758312)
+texture = ExtResource("2_jjvhh")
 
 [node name="Hippo" parent="." unique_id=1051828507 instance=ExtResource("3_jjvhh")]
 position = Vector2(872, 471)
+
+[node name="Hammer" parent="." unique_id=1920266314 instance=ExtResource("1_jjgbg")]
