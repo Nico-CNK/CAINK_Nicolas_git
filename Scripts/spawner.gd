@@ -1,11 +1,15 @@
-extends Node
+extends Node2D
+class_name AnimalSpawner
+
+@export var scenes_to_spawn: Array[PackedScene]
+@export var spawning_markers: Array[Marker2D]
 
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
+func _on_timer_timeout() -> void:
+	spawn_one_animal(scenes_to_spawn.pick_random())
 
+func spawn_one_animal(scene_to_spawn: PackedScene):
+	var new_animal: Animal = scene_to_spawn.instantiate() as Animal
+	new_animal.position = spawning_markers.pick_random().position
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+	add_child(new_animal)

@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://bdjk0glg0lrd1"]
+
+[ext_resource type="Script" uid="uid://4qb2etu5qodl" path="res://Scripts/spawner.gd" id="1_njies"]
+[ext_resource type="Texture2D" uid="uid://cgrkdsrxoll8o" path="res://Assets/Sprites/Background_Grid.png" id="1_tu3tp"]
+[ext_resource type="PackedScene" uid="uid://x84fokv1ns67" path="res://Scenes/Animals/hippo.tscn" id="2_qxrmv"]
+[ext_resource type="PackedScene" uid="uid://b45kls7pdyj23" path="res://Scenes/Animals/round_rabbit.tscn" id="3_sb1u5"]
+[ext_resource type="PackedScene" uid="uid://rttglugdlg23" path="res://Scenes/Animals/snake.tscn" id="4_i12t1"]
+[ext_resource type="PackedScene" uid="uid://bgyf322ptetp5" path="res://Scenes/Animals/square_rabbit.tscn" id="5_w5f3h"]
+
+[node name="Markers" type="Node2D" unique_id=1656878297 node_paths=PackedStringArray("spawning_markers")]
+script = ExtResource("1_njies")
+scenes_to_spawn = Array[PackedScene]([ExtResource("2_qxrmv"), ExtResource("3_sb1u5"), ExtResource("4_i12t1"), ExtResource("5_w5f3h")])
+spawning_markers = [NodePath("A1"), NodePath("A2"), NodePath("A3"), NodePath("A4"), NodePath("A5"), NodePath("B1"), NodePath("B2"), NodePath("B3"), NodePath("B4"), NodePath("B5"), NodePath("C1"), NodePath("C2"), NodePath("C3"), NodePath("C4"), NodePath("C5")]
+
+[node name="BackgroundGrid" type="Sprite2D" parent="." unique_id=897866441]
+position = Vector2(139, 46)
+scale = Vector2(0.6234015, 0.6234016)
+texture = ExtResource("1_tu3tp")
+centered = false
+
+[node name="A1" type="Marker2D" parent="." unique_id=194286623]
+position = Vector2(297, 210)
+
+[node name="A2" type="Marker2D" parent="." unique_id=1195972039]
+position = Vector2(620, 210)
+
+[node name="A3" type="Marker2D" parent="." unique_id=896042945]
+position = Vector2(945, 210)
+
+[node name="A4" type="Marker2D" parent="." unique_id=498173234]
+position = Vector2(1268, 210)
+
+[node name="A5" type="Marker2D" parent="." unique_id=606193076]
+position = Vector2(1602, 210)
+
+[node name="B1" type="Marker2D" parent="." unique_id=1341178469]
+position = Vector2(297, 544)
+
+[node name="B2" type="Marker2D" parent="." unique_id=140612487]
+position = Vector2(620, 544)
+
+[node name="B3" type="Marker2D" parent="." unique_id=480242758]
+position = Vector2(945, 544)
+
+[node name="B4" type="Marker2D" parent="." unique_id=1796925629]
+position = Vector2(1268, 544)
+
+[node name="B5" type="Marker2D" parent="." unique_id=378214951]
+position = Vector2(1602, 544)
+
+[node name="C1" type="Marker2D" parent="." unique_id=1906962354]
+position = Vector2(297, 862)
+
+[node name="C2" type="Marker2D" parent="." unique_id=612209478]
+position = Vector2(620, 862)
+
+[node name="C3" type="Marker2D" parent="." unique_id=1159577141]
+position = Vector2(945, 862)
+
+[node name="C4" type="Marker2D" parent="." unique_id=1735148669]
+position = Vector2(1268, 862)
+
+[node name="C5" type="Marker2D" parent="." unique_id=1521853140]
+position = Vector2(1602, 862)
+
+[node name="Timer" type="Timer" parent="." unique_id=413408492]
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
