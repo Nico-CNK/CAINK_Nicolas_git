@@ -16,8 +16,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("hammer_click"):
 		audio_stream_player_2d.play()
 		for overlapping_area in get_overlapping_areas():
-			if overlapping_area.name == "Hippo":
-				overlapping_area.take_damage(1)
+			overlapping_area.take_damage(1)
 	
 
 func _process(delta: float) -> void:
