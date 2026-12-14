@@ -1,6 +1,5 @@
 extends Node
 @onready var hammer: Hammer = $Hammer
-@onready var hippo: Animal = $Hippo
 @onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
 @onready var animal_spawner: AnimalSpawner = $AnimalSpawner
 
@@ -12,8 +11,6 @@ var score: int = 0:
 
 
 func _ready() -> void:
-	hippo.health = 3
-	print(hippo.health)
 	animal_spawner.on_animal_created.connect(init_animal)
 
 func init_animal(animal_to_init: Animal):
