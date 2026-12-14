@@ -1,16 +1,10 @@
 [gd_scene format=3 uid="uid://rttglugdlg23"]
 
+[ext_resource type="PackedScene" uid="uid://x84fokv1ns67" path="res://Scenes/Animals/hippo.tscn" id="1_lm13n"]
 [ext_resource type="Texture2D" uid="uid://clbpchvq80dv7" path="res://Assets/Sprites/snake.png" id="1_rp6rh"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_cbyeo"]
-size = Vector2(292, 276)
+[node name="Snake" unique_id=1051828507 instance=ExtResource("1_lm13n")]
 
-[node name="Hippo" type="Area2D" unique_id=1051828507]
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2104901842]
-scale = Vector2(0.73046875, 0.73046875)
+[node name="Sprite2D" parent="." index="0" unique_id=2104901842]
+scale = Vector2(0.75000006, 0.75000006)
 texture = ExtResource("1_rp6rh")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=33238307]
-position = Vector2(1, -1)
-shape = SubResource("RectangleShape2D_cbyeo")

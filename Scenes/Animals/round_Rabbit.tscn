@@ -1,16 +1,10 @@
-[gd_scene format=3 uid="uid://dlbwvu54x35lv"]
+[gd_scene format=3 uid="uid://b45kls7pdyj23"]
 
-[ext_resource type="Texture2D" uid="uid://di4sd7ykoj37p" path="res://Assets/Sprites/round_rabbit.png" id="1_bsi01"]
+[ext_resource type="PackedScene" uid="uid://x84fokv1ns67" path="res://Scenes/Animals/hippo.tscn" id="1_l0pev"]
+[ext_resource type="Texture2D" uid="uid://di4sd7ykoj37p" path="res://Assets/Sprites/round_rabbit.png" id="2_85f0n"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_cbyeo"]
-size = Vector2(292, 276)
+[node name="R_Rabbit" unique_id=1051828507 instance=ExtResource("1_l0pev")]
 
-[node name="Hippo" type="Area2D" unique_id=1051828507]
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2104901842]
-scale = Vector2(0.73046875, 0.73046875)
-texture = ExtResource("1_bsi01")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=33238307]
-position = Vector2(1, -1)
-shape = SubResource("RectangleShape2D_cbyeo")
+[node name="Sprite2D" parent="." index="0" unique_id=2104901842]
+scale = Vector2(0.76953125, 0.76953125)
+texture = ExtResource("2_85f0n")
