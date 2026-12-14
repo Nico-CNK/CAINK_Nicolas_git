@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://rttglugdlg23" path="res://Scenes/Animals/snake.tscn" id="4_i12t1"]
 [ext_resource type="PackedScene" uid="uid://bgyf322ptetp5" path="res://Scenes/Animals/square_rabbit.tscn" id="5_w5f3h"]
 
-[node name="Markers" type="Node2D" unique_id=1656878297 node_paths=PackedStringArray("spawning_markers")]
+[node name="AnimalSpawner" type="Node2D" unique_id=1656878297 node_paths=PackedStringArray("spawning_markers")]
 script = ExtResource("1_njies")
 scenes_to_spawn = Array[PackedScene]([ExtResource("2_qxrmv"), ExtResource("3_sb1u5"), ExtResource("4_i12t1"), ExtResource("5_w5f3h")])
 spawning_markers = [NodePath("A1"), NodePath("A2"), NodePath("A3"), NodePath("A4"), NodePath("A5"), NodePath("B1"), NodePath("B2"), NodePath("B3"), NodePath("B4"), NodePath("B5"), NodePath("C1"), NodePath("C2"), NodePath("C3"), NodePath("C4"), NodePath("C5")]

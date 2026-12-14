@@ -8,12 +8,12 @@
 [ext_resource type="PackedScene" uid="uid://b45kls7pdyj23" path="res://Scenes/Animals/round_rabbit.tscn" id="7_ynf5e"]
 [ext_resource type="PackedScene" uid="uid://rttglugdlg23" path="res://Scenes/Animals/snake.tscn" id="8_hptm8"]
 [ext_resource type="PackedScene" uid="uid://bgyf322ptetp5" path="res://Scenes/Animals/square_rabbit.tscn" id="9_d1ilt"]
-[ext_resource type="PackedScene" uid="uid://bdjk0glg0lrd1" path="res://Scenes/markers.tscn" id="10_hptm8"]
+[ext_resource type="PackedScene" uid="uid://bdjk0glg0lrd1" path="res://Scenes/animal_spawner.tscn" id="10_hptm8"]
 
 [node name="Main" type="Node2D" unique_id=2013390548]
 script = ExtResource("1_bo1nx")
 
-[node name="Markers" parent="." unique_id=1656878297 instance=ExtResource("10_hptm8")]
+[node name="AnimalSpawner" parent="." unique_id=1656878297 instance=ExtResource("10_hptm8")]
 
 [node name="Hippo" parent="." unique_id=1051828507 instance=ExtResource("3_jjvhh")]
 position = Vector2(872, 471)
