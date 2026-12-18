@@ -6,8 +6,10 @@ class_name Animal
 @onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 
-signal died
+signal died()
+signal dead_animal(animal)
 var is_dead: bool = false
+var animal_type: String
 
 @export var max_health: int = 2
 var health: int:
@@ -15,6 +17,7 @@ var health: int:
 		health = clampi(value, 0, max_health)
 		if health <= 0:
 			died.emit()
+			dead_animal.emit(self)
 	
 func _ready() -> void:
 	health = max_health

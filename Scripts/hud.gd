@@ -13,3 +13,6 @@ func update_score(new_score:int):
 
 func update_timer(new_timer:float):
 	countdown_label.text = "Timer: %d" %new_timer
+
+func update_life(new_life:float, max_life):
+	life_label.text = "Life: %d/%d" % [new_life, max_life]

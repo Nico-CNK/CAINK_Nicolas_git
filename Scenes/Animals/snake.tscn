@@ -2,8 +2,10 @@
 
 [ext_resource type="PackedScene" uid="uid://x84fokv1ns67" path="res://Scenes/Animals/hippo.tscn" id="1_lm13n"]
 [ext_resource type="Texture2D" uid="uid://clbpchvq80dv7" path="res://Assets/Sprites/snake.png" id="1_rp6rh"]
+[ext_resource type="Script" uid="uid://cd00515xsaa65" path="res://Scripts/snake.gd" id="2_4f1di"]
 
 [node name="Snake" unique_id=1051828507 instance=ExtResource("1_lm13n")]
+script = ExtResource("2_4f1di")
 
 [node name="Sprite2D" parent="." index="0" unique_id=2104901842]
 scale = Vector2(0.75000006, 0.75000006)

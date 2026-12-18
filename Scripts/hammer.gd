@@ -3,13 +3,13 @@ class_name Hammer
 @onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 #Parameters
-@export var life: int = 3
 @export var damage: int = 1
 
 #Signals
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	
 	pass 
 
 func _unhandled_input(event: InputEvent) -> void:
