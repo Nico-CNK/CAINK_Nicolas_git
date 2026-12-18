@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://b45kls7pdyj23" path="res://Scenes/Animals/round_rabbit.tscn" id="7_ynf5e"]
 [ext_resource type="PackedScene" uid="uid://rttglugdlg23" path="res://Scenes/Animals/snake.tscn" id="8_hptm8"]
 [ext_resource type="PackedScene" uid="uid://bgyf322ptetp5" path="res://Scenes/Animals/square_rabbit.tscn" id="9_d1ilt"]
+[ext_resource type="PackedScene" uid="uid://2rh1vexwivfe" path="res://Scenes/HUD.tscn" id="10_d1ilt"]
 [ext_resource type="PackedScene" uid="uid://bdjk0glg0lrd1" path="res://Scenes/animal_spawner.tscn" id="10_hptm8"]
 
 [node name="Main" type="Node2D" unique_id=2013390548]
@@ -27,3 +28,5 @@ scenes_to_spawn = Array[PackedScene]([ExtResource("3_jjvhh"), ExtResource("7_ynf
 
 [node name="SpawnTimer" type="Timer" parent="Marker2D" unique_id=2040660137]
 unique_name_in_owner = true
+
+[node name="HUD" parent="." unique_id=1373144689 instance=ExtResource("10_d1ilt")]
