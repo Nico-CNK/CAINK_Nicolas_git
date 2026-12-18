@@ -1,11 +1,8 @@
 [gd_scene format=3 uid="uid://2rh1vexwivfe"]
 
-[ext_resource type="PackedScene" uid="uid://bdjk0glg0lrd1" path="res://Scenes/animal_spawner.tscn" id="1_jo1ms"]
 [ext_resource type="FontFile" uid="uid://d3n5htiihqrnk" path="res://Assets/Font/Pixel Digivolve.otf" id="1_sd512"]
 
 [node name="HUD" type="CanvasLayer" unique_id=1373144689]
-
-[node name="AnimalSpawner" parent="." unique_id=1656878297 instance=ExtResource("1_jo1ms")]
 
 [node name="Score_Label" type="Label" parent="." unique_id=208867015]
 anchors_preset = 1
@@ -34,10 +31,14 @@ theme_override_fonts/font = ExtResource("1_sd512")
 text = "Life : [X/X]"
 
 [node name="Countdown_Label" type="Label" parent="." unique_id=244017196]
-offset_left = 875.0
-offset_top = 12.0
-offset_right = 1021.0
-offset_bottom = 35.0
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -109.0
+offset_top = 10.0
+offset_right = 109.0
+offset_bottom = 39.0
+grow_horizontal = 2
 size_flags_horizontal = 4
 theme_override_constants/outline_size = 3
 theme_override_fonts/font = ExtResource("1_sd512")
