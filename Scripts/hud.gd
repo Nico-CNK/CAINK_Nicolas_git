@@ -1,0 +1,12 @@
+extends CanvasLayer
+class_name HUD
+
+#HUD items
+@onready var score_label: Label = %Score_Label
+@onready var life_label: Label = %Life_Label
+@onready var countdown_label: Label = %Countdown_Label
+@onready var restart_button: Button = %Restart_Button
+
+
+func update_score(new_score:int):
+	score_label.text = "Score: %d" %new_score

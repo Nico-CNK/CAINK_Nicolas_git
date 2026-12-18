@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://bgyf322ptetp5" path="res://Scenes/Animals/square_rabbit.tscn" id="9_d1ilt"]
 [ext_resource type="PackedScene" uid="uid://2rh1vexwivfe" path="res://Scenes/HUD.tscn" id="10_d1ilt"]
 [ext_resource type="PackedScene" uid="uid://bdjk0glg0lrd1" path="res://Scenes/animal_spawner.tscn" id="10_hptm8"]
+[ext_resource type="Script" uid="uid://c3vcnl4henv2o" path="res://Scripts/hud.gd" id="11_d1ilt"]
 
 [node name="Main" type="Node2D" unique_id=2013390548]
 script = ExtResource("1_bo1nx")
@@ -30,3 +31,4 @@ scenes_to_spawn = Array[PackedScene]([ExtResource("3_jjvhh"), ExtResource("7_ynf
 unique_name_in_owner = true
 
 [node name="HUD" parent="." unique_id=1373144689 instance=ExtResource("10_d1ilt")]
+script = ExtResource("11_d1ilt")

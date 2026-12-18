@@ -5,6 +5,7 @@
 [node name="HUD" type="CanvasLayer" unique_id=1373144689]
 
 [node name="Score_Label" type="Label" parent="." unique_id=208867015]
+unique_name_in_owner = true
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -18,6 +19,7 @@ theme_override_fonts/font = ExtResource("1_sd512")
 text = "Score : [SCORE]"
 
 [node name="Life_Label" type="Label" parent="." unique_id=1689193189]
+unique_name_in_owner = true
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -31,6 +33,7 @@ theme_override_fonts/font = ExtResource("1_sd512")
 text = "Life : [X/X]"
 
 [node name="Countdown_Label" type="Label" parent="." unique_id=244017196]
+unique_name_in_owner = true
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
@@ -48,6 +51,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Restart_Button" type="Button" parent="." unique_id=835658699]
+unique_name_in_owner = true
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
