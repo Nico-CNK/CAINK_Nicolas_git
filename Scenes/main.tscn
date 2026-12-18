@@ -32,3 +32,7 @@ unique_name_in_owner = true
 
 [node name="HUD" parent="." unique_id=1373144689 instance=ExtResource("10_d1ilt")]
 script = ExtResource("11_d1ilt")
+
+[node name="GameOverTimer" type="Timer" parent="." unique_id=1027559756]
+wait_time = 30.0
+autostart = true

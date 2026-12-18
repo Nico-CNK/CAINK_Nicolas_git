@@ -10,3 +10,6 @@ class_name HUD
 
 func update_score(new_score:int):
 	score_label.text = "Score: %d" %new_score
+
+func update_timer(new_timer:float):
+	countdown_label.text = "Timer: %d" %new_timer

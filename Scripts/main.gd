@@ -3,6 +3,7 @@ extends Node
 @onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
 @onready var animal_spawner: AnimalSpawner = $AnimalSpawner
 @onready var hud: HUD = $HUD
+@onready var game_over_timer: Timer = $GameOverTimer
 
 
 #Variables
@@ -16,6 +17,8 @@ func _ready() -> void:
 	hud.update_score(score)
 	animal_spawner.on_animal_created.connect(init_animal)
 	
+func _process(delta: float) -> void:	
+	hud.update_timer(game_over_timer.get_time_left())
 
 func init_animal(animal_to_init: Animal):
 	animal_to_init.died.connect(on_animal_died)
