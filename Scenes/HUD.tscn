@@ -52,6 +52,7 @@ vertical_alignment = 1
 
 [node name="Restart_Button" type="Button" parent="." unique_id=835658699]
 unique_name_in_owner = true
+visible = false
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
