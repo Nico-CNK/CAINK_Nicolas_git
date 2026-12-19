@@ -19,7 +19,6 @@ func _ready() -> void:
 	#Score initialization
 	life = max_life
 	init_HUD()
-	animal_spawner.on_animal_created.connect(init_animal)
 	animal_spawner.dead_animal.connect(on_animal_died)
 	hud.restart_button_pressed.connect(restart_game)
 	
@@ -27,8 +26,6 @@ func _process(delta: float) -> void:
 	#Countdown updating on screen:
 	hud.update_timer(game_over_timer.get_time_left())
 
-func init_animal(animal_to_init: Animal):
-	animal_to_init.died.connect(on_animal_died)
 	
 func on_animal_died(animal:Animal):
 	audio_stream_player_2d.play()
