@@ -3,10 +3,16 @@ class_name AnimalSpawner
 
 @export var scenes_to_spawn: Array[PackedScene]
 @export var spawning_markers: Array[Marker2D]
+@onready var spawn_timer: Timer = %SpawnTimer
+var rand_timer: float = randf_range(0.5, 1)
+
 
 signal on_animal_created(new_animal: Animal)
 signal dead_animal(animal)
 
+func _ready() -> void:
+	start_spawning()
+	
 func _on_timer_timeout() -> void:
 	spawn_one_animal(scenes_to_spawn.pick_random())
 
@@ -19,3 +25,9 @@ func spawn_one_animal(scene_to_spawn: PackedScene):
 
 func on_animal_killed(animal):
 	dead_animal.emit(animal)
+
+func start_spawning():
+	spawn_timer.set_wait_time(rand_timer)
+	spawn_timer.start()
+	print(spawn_timer.wait_time)
+

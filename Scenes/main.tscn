@@ -2,12 +2,7 @@
 
 [ext_resource type="Script" uid="uid://do1ftgbynf623" path="res://Scripts/main.gd" id="1_bo1nx"]
 [ext_resource type="PackedScene" uid="uid://dujo6pnabyxw8" path="res://Scenes/hammer.tscn" id="1_jjgbg"]
-[ext_resource type="PackedScene" uid="uid://x84fokv1ns67" path="res://Scenes/Animals/hippo.tscn" id="3_jjvhh"]
 [ext_resource type="AudioStream" uid="uid://dws6xuuktj6nq" path="res://Assets/Sounds/impactBell_heavy_003.ogg" id="5_kry3j"]
-[ext_resource type="Script" uid="uid://4qb2etu5qodl" path="res://Scripts/spawner.gd" id="6_21xkr"]
-[ext_resource type="PackedScene" uid="uid://b45kls7pdyj23" path="res://Scenes/Animals/round_rabbit.tscn" id="7_ynf5e"]
-[ext_resource type="PackedScene" uid="uid://rttglugdlg23" path="res://Scenes/Animals/snake.tscn" id="8_hptm8"]
-[ext_resource type="PackedScene" uid="uid://bgyf322ptetp5" path="res://Scenes/Animals/square_rabbit.tscn" id="9_d1ilt"]
 [ext_resource type="PackedScene" uid="uid://2rh1vexwivfe" path="res://Scenes/HUD.tscn" id="10_d1ilt"]
 [ext_resource type="PackedScene" uid="uid://bdjk0glg0lrd1" path="res://Scenes/animal_spawner.tscn" id="10_hptm8"]
 [ext_resource type="Script" uid="uid://c3vcnl4henv2o" path="res://Scripts/hud.gd" id="11_d1ilt"]
@@ -21,14 +16,6 @@ script = ExtResource("1_bo1nx")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1065706534]
 stream = ExtResource("5_kry3j")
-
-[node name="Marker2D" type="Marker2D" parent="." unique_id=255348616]
-position = Vector2(275, 191)
-script = ExtResource("6_21xkr")
-scenes_to_spawn = Array[PackedScene]([ExtResource("3_jjvhh"), ExtResource("7_ynf5e"), ExtResource("8_hptm8"), ExtResource("9_d1ilt")])
-
-[node name="SpawnTimer" type="Timer" parent="Marker2D" unique_id=2040660137]
-unique_name_in_owner = true
 
 [node name="HUD" parent="." unique_id=1373144689 instance=ExtResource("10_d1ilt")]
 script = ExtResource("11_d1ilt")

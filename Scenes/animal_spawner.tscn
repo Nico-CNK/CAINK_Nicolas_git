@@ -63,7 +63,8 @@ position = Vector2(1268, 862)
 [node name="C5" type="Marker2D" parent="." unique_id=1521853140]
 position = Vector2(1602, 862)
 
-[node name="Timer" type="Timer" parent="." unique_id=413408492]
+[node name="SpawnTimer" type="Timer" parent="." unique_id=413408492]
+unique_name_in_owner = true
 autostart = true
 
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="SpawnTimer" to="." method="_on_timer_timeout"]

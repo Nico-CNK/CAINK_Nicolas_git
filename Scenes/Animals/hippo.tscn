@@ -19,11 +19,12 @@ texture = ExtResource("1_v6qnu")
 position = Vector2(1, -1)
 shape = SubResource("RectangleShape2D_cbyeo")
 
-[node name="Timer" type="Timer" parent="." unique_id=1756826499]
+[node name="DisappearingTimer" type="Timer" parent="." unique_id=1756826499]
+unique_name_in_owner = true
 wait_time = 5.0
 autostart = true
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=517953136]
 stream = ExtResource("3_qpeic")
 
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="DisappearingTimer" to="." method="_on_disappearing_timer_timeout"]
