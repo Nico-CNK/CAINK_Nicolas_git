@@ -5,7 +5,6 @@
 [ext_resource type="AudioStream" uid="uid://dws6xuuktj6nq" path="res://Assets/Sounds/impactBell_heavy_003.ogg" id="5_kry3j"]
 [ext_resource type="PackedScene" uid="uid://2rh1vexwivfe" path="res://Scenes/HUD.tscn" id="10_d1ilt"]
 [ext_resource type="PackedScene" uid="uid://bdjk0glg0lrd1" path="res://Scenes/animal_spawner.tscn" id="10_hptm8"]
-[ext_resource type="Script" uid="uid://c3vcnl4henv2o" path="res://Scripts/hud.gd" id="11_d1ilt"]
 
 [node name="Main" type="Node2D" unique_id=2013390548]
 script = ExtResource("1_bo1nx")
@@ -18,8 +17,9 @@ script = ExtResource("1_bo1nx")
 stream = ExtResource("5_kry3j")
 
 [node name="HUD" parent="." unique_id=1373144689 instance=ExtResource("10_d1ilt")]
-script = ExtResource("11_d1ilt")
 
 [node name="GameOverTimer" type="Timer" parent="." unique_id=1027559756]
 wait_time = 30.0
 autostart = true
+
+[connection signal="timeout" from="GameOverTimer" to="." method="_on_game_over_timer_timeout"]

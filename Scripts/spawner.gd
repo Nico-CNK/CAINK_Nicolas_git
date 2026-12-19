@@ -31,3 +31,13 @@ func start_spawning():
 	spawn_timer.start()
 	print(spawn_timer.wait_time)
 
+func clear_and_stop():
+	clear_animals()
+	stop_timer()
+	
+func stop_timer():
+	spawn_timer.stop()
+func clear_animals():
+	for child in get_children():
+		if (child is Animal):
+			child.queue_free()
