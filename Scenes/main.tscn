@@ -10,8 +10,12 @@
 script = ExtResource("1_bo1nx")
 
 [node name="AnimalSpawner" parent="." unique_id=1656878297 instance=ExtResource("10_hptm8")]
+position = Vector2(-15, 51)
+scale = Vector2(1.005, 1)
 
 [node name="Hammer" parent="." unique_id=1920266314 instance=ExtResource("1_jjgbg")]
+position = Vector2(954, 562)
+scale = Vector2(0.79999757, 0.79999757)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1065706534]
 stream = ExtResource("5_kry3j")

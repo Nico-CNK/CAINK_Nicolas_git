@@ -27,28 +27,31 @@ unique_name_in_owner = true
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -150.0
+offset_left = -160.0
 offset_top = 10.0
-offset_right = -12.0
-offset_bottom = 30.0
+offset_right = -40.0
+offset_bottom = 39.0
 grow_horizontal = 0
+scale = Vector2(1, 1.0126582)
 theme_override_constants/outline_size = 3
 theme_override_fonts/font = ExtResource("1_sd512")
-text = "Score : [SCORE]"
+theme_override_font_sizes/font_size = 24
+text = "Score : 0"
 
 [node name="Life_Label" type="Label" parent="." unique_id=1689193189]
 unique_name_in_owner = true
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -150.0
-offset_top = 30.0
-offset_right = -53.0
-offset_bottom = 53.0
+offset_left = -160.0
+offset_top = 53.0
+offset_right = -38.0
+offset_bottom = 82.0
 grow_horizontal = 0
 theme_override_constants/outline_size = 3
 theme_override_fonts/font = ExtResource("1_sd512")
-text = "Life : [X/X]"
+theme_override_font_sizes/font_size = 24
+text = "Life : 3/3"
 
 [node name="Countdown_Label" type="Label" parent="." unique_id=244017196]
 unique_name_in_owner = true
