@@ -43,7 +43,6 @@ func on_animal_removed(animal: Animal):
 func start_spawning():
 	spawn_timer.set_wait_time(rand_timer)
 	spawn_timer.start()
-	print(spawn_timer.wait_time)
 
 func clear_and_stop():
 	clear_animals()
