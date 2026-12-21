@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://bgyf322ptetp5"]
 
-[ext_resource type="PackedScene" uid="uid://x84fokv1ns67" path="res://Scenes/Animals/hippo.tscn" id="1_30dct"]
+[ext_resource type="PackedScene" uid="uid://x84fokv1ns67" path="res://Scenes/Animals/animal.tscn" id="1_30dct"]
+[ext_resource type="Script" uid="uid://dsx7h5q5v5f8i" path="res://Scripts/Animals_scripts/square_rabbit.gd" id="2_56asm"]
 [ext_resource type="Texture2D" uid="uid://dtwqcwmal7mqu" path="res://Assets/Sprites/square_rabbit.png" id="2_u6n4c"]
 
 [node name="S_Rabbit" unique_id=1051828507 instance=ExtResource("1_30dct")]
+script = ExtResource("2_56asm")
 
 [node name="Sprite2D" parent="." index="0" unique_id=2104901842]
 scale = Vector2(0.6796875, 0.6796875)

@@ -1,30 +1,7 @@
-[gd_scene format=3 uid="uid://x84fokv1ns67"]
+[gd_scene format=3 uid="uid://cjyn60utoljj5"]
 
-[ext_resource type="Script" uid="uid://ykbu45yhig0s" path="res://Scripts/animal.gd" id="1_lkr2h"]
-[ext_resource type="Texture2D" uid="uid://c4bs7qjojkf0r" path="res://Assets/Sprites/hippo.png" id="1_v6qnu"]
-[ext_resource type="AudioStream" uid="uid://dws6xuuktj6nq" path="res://Assets/Sounds/impactBell_heavy_003.ogg" id="3_qpeic"]
+[ext_resource type="PackedScene" uid="uid://x84fokv1ns67" path="res://Scenes/Animals/animal.tscn" id="1_mtsr4"]
+[ext_resource type="Script" uid="uid://cw3grmtkqxnw0" path="res://Scripts/Animals_scripts/hippo.gd" id="2_lkr2h"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_cbyeo"]
-size = Vector2(292, 276)
-
-[node name="Hippo" type="Area2D" unique_id=1051828507]
-collision_layer = 4
-collision_mask = 4
-script = ExtResource("1_lkr2h")
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2104901842]
-texture = ExtResource("1_v6qnu")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=33238307]
-position = Vector2(1, -1)
-shape = SubResource("RectangleShape2D_cbyeo")
-
-[node name="DisappearingTimer" type="Timer" parent="." unique_id=1756826499]
-unique_name_in_owner = true
-wait_time = 5.0
-autostart = true
-
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=517953136]
-stream = ExtResource("3_qpeic")
-
-[connection signal="timeout" from="DisappearingTimer" to="." method="_on_disappearing_timer_timeout"]
+[node name="Hippo" unique_id=1051828507 instance=ExtResource("1_mtsr4")]
+script = ExtResource("2_lkr2h")

@@ -31,7 +31,7 @@ func on_animal_died(animal:Animal):
 	audio_stream_player_2d.play()
 	score += 1
 	hud.update_score(score)
-	if animal.animal_type == "snake":
+	if animal.animal_type == Animal.AnimalType.SNAKE:
 		life -= 1
 		print("vie restante: ", life)
 	hud.update_life(life, max_life)
