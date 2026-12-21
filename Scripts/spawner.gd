@@ -2,7 +2,7 @@ extends Node2D
 class_name AnimalSpawner
 
 @export var scenes_to_spawn: Array[PackedScene]
-@export var spawning_markers: Array[Marker2D]
+@export var spawning_markers: Array[SpawnMarker]
 @onready var spawn_timer: Timer = %SpawnTimer
 var rand_timer: float = randf_range(0.5, 1)
 
@@ -17,15 +17,29 @@ func _on_timer_timeout() -> void:
 	spawn_one_animal(scenes_to_spawn.pick_random())
 
 func spawn_one_animal(scene_to_spawn: PackedScene):
+	var free_markers: Array[SpawnMarker] = []
+	for marker in spawning_markers:
+		if marker.is_free:
+			free_markers.append(marker)
+	if free_markers.is_empty():
+		return
+	var chosen_marker = free_markers.pick_random()
 	var new_animal: Animal = scene_to_spawn.instantiate() as Animal
+	chosen_marker.is_free = false
+	new_animal.spawn_marker = chosen_marker
+	new_animal.position = chosen_marker.position
 	new_animal.dead_animal.connect(on_animal_killed)
-	new_animal.position = spawning_markers.pick_random().position
+	new_animal.removed.connect(on_animal_removed)
 	add_child(new_animal)
 	on_animal_created.emit(new_animal)
 
 func on_animal_killed(animal):
 	dead_animal.emit(animal)
-
+	
+func on_animal_removed(animal: Animal):
+	if animal.spawn_marker != null:
+		animal.spawn_marker.is_free = true
+	
 func start_spawning():
 	spawn_timer.set_wait_time(rand_timer)
 	spawn_timer.start()

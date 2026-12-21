@@ -7,16 +7,19 @@ class_name Animal
 
 
 signal died()
-signal dead_animal(animal)
+signal dead_animal(animal: Animal)
+signal removed(animal: Animal)
 var is_dead: bool = false
 var animal_type: String
 var rand_time: float = randf_range(0.5,1.5)
+var spawn_marker: SpawnMarker
 
 @export var max_health: int = 2
 var health: int:
 	set(value):
 		health = clampi(value, 0, max_health)
 		if health <= 0:
+			is_dead = true
 			died.emit()
 			dead_animal.emit(self)
 	
@@ -44,6 +47,7 @@ func on_died() -> void:
 	await play_death_animation()
 	disappear()
 func disappear() -> void:
+	removed.emit(self)
 	queue_free()
 #ANIMATION SI MORT PAR MAILLET
 func play_death_animation() -> void:
