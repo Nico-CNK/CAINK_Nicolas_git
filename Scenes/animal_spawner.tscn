@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://b45kls7pdyj23" path="res://Scenes/Animals/round_rabbit.tscn" id="3_sb1u5"]
 [ext_resource type="PackedScene" uid="uid://rttglugdlg23" path="res://Scenes/Animals/snake.tscn" id="4_i12t1"]
 [ext_resource type="PackedScene" uid="uid://bgyf322ptetp5" path="res://Scenes/Animals/square_rabbit.tscn" id="5_w5f3h"]
+[ext_resource type="Script" uid="uid://dm6rxwnr6blls" path="res://Scripts/marker.gd" id="7_gte47"]
 
 [node name="AnimalSpawner" type="Node2D" unique_id=1656878297 node_paths=PackedStringArray("spawning_markers")]
 script = ExtResource("1_njies")
@@ -20,48 +21,63 @@ centered = false
 
 [node name="A1" type="Marker2D" parent="." unique_id=194286623]
 position = Vector2(297, 210)
+script = ExtResource("7_gte47")
 
 [node name="A2" type="Marker2D" parent="." unique_id=1195972039]
 position = Vector2(620, 210)
+script = ExtResource("7_gte47")
 
 [node name="A3" type="Marker2D" parent="." unique_id=896042945]
 position = Vector2(945, 210)
+script = ExtResource("7_gte47")
 
 [node name="A4" type="Marker2D" parent="." unique_id=498173234]
 position = Vector2(1268, 210)
+script = ExtResource("7_gte47")
 
 [node name="A5" type="Marker2D" parent="." unique_id=606193076]
 position = Vector2(1602, 210)
+script = ExtResource("7_gte47")
 
 [node name="B1" type="Marker2D" parent="." unique_id=1341178469]
 position = Vector2(297, 544)
+script = ExtResource("7_gte47")
 
 [node name="B2" type="Marker2D" parent="." unique_id=140612487]
 position = Vector2(620, 544)
+script = ExtResource("7_gte47")
 
 [node name="B3" type="Marker2D" parent="." unique_id=480242758]
 position = Vector2(945, 544)
+script = ExtResource("7_gte47")
 
 [node name="B4" type="Marker2D" parent="." unique_id=1796925629]
 position = Vector2(1268, 544)
+script = ExtResource("7_gte47")
 
 [node name="B5" type="Marker2D" parent="." unique_id=378214951]
 position = Vector2(1602, 544)
+script = ExtResource("7_gte47")
 
 [node name="C1" type="Marker2D" parent="." unique_id=1906962354]
 position = Vector2(297, 862)
+script = ExtResource("7_gte47")
 
 [node name="C2" type="Marker2D" parent="." unique_id=612209478]
 position = Vector2(620, 862)
+script = ExtResource("7_gte47")
 
 [node name="C3" type="Marker2D" parent="." unique_id=1159577141]
 position = Vector2(945, 862)
+script = ExtResource("7_gte47")
 
 [node name="C4" type="Marker2D" parent="." unique_id=1735148669]
 position = Vector2(1268, 862)
+script = ExtResource("7_gte47")
 
 [node name="C5" type="Marker2D" parent="." unique_id=1521853140]
 position = Vector2(1602, 862)
+script = ExtResource("7_gte47")
 
 [node name="SpawnTimer" type="Timer" parent="." unique_id=413408492]
 unique_name_in_owner = true
