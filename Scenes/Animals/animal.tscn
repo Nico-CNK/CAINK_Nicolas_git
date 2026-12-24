@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://x84fokv1ns67"]
 
-[ext_resource type="Script" uid="uid://ykbu45yhig0s" path="res://Scripts/animal.gd" id="1_lkr2h"]
+[ext_resource type="Script" uid="uid://ykbu45yhig0s" path="res://Scripts/Animals_scripts/animal.gd" id="1_lkr2h"]
 [ext_resource type="Texture2D" uid="uid://c4bs7qjojkf0r" path="res://Assets/Sprites/hippo.png" id="1_v6qnu"]
 [ext_resource type="AudioStream" uid="uid://dws6xuuktj6nq" path="res://Assets/Sounds/impactBell_heavy_003.ogg" id="3_qpeic"]
 
