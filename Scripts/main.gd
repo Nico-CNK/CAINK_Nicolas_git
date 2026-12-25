@@ -29,7 +29,7 @@ func _process(delta: float) -> void:
 	
 func on_animal_died(animal:Animal):
 	audio_stream_player_2d.play()
-	score += 1
+	score += animal.max_health
 	hud.update_score(score)
 	if animal.animal_type == Animal.AnimalType.SNAKE:
 		life -= 1
