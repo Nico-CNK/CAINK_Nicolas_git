@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Tape-Taupe"
+config/name="CAINK_Nicolas_project"
 run/main_scene="uid://c610edbgi2gai"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"

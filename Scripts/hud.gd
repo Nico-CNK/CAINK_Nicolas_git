@@ -7,6 +7,8 @@ class_name HUD
 @onready var countdown_label: Label = %Countdown_Label
 @onready var game_over: Label = %"GAME OVER"
 @onready var restart_button: Button = %Restart_Button
+
+#Screen variables:
 var screen_size_x: float = 1920
 var screen_size_y: float = 1080
 var screen_size: Vector2 = Vector2(screen_size_x, screen_size_y)
@@ -14,10 +16,13 @@ var screen_size: Vector2 = Vector2(screen_size_x, screen_size_y)
 	screen_size_x*0.5-game_over.size.x*0.5, 
 	screen_size_y*0.15-game_over.size.y*0.5)
 
+#Variables
 var is_game_over: bool = false
 
+#Signaux
 signal restart_button_pressed
 
+#Fonctions
 func _ready() -> void:
 	is_game_over = false
 
